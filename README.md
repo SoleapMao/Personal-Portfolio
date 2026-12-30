@@ -32,7 +32,7 @@ personal-portfolio/
 
 ## Live Demo
 
-Coming soon!
+https://soleapmao.github.io/Personal-Portfolio/
 
 ## What I Learned
 
